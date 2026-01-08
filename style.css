@@ -1,0 +1,53 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+
+}
+.navbar{
+  display: flex;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+.navbar .logo img{
+  height: 40px;
+
+}
+.navbar .menu {
+  flex: 1;
+  text-align: center;
+
+}
+.navbar .menu ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+
+}
+.navbar .menu ul li a{
+  text-decoration: none;
+  color:darkblue;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s;
+
+}
+.navbar .nav-button button{
+  background-color: #1DB954;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.navbar .nav-button button:hover{
+  background-color: #17a44b;
+  transform: translate(-2px);
+}
